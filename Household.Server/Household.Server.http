@@ -1,0 +1,6 @@
+@Household.Server_HostAddress = http://localhost:5009
+
+GET {{Household.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
